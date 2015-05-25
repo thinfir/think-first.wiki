@@ -10,7 +10,7 @@ Unfortunately this information is not readily available. This project aims to ch
 This site will give an overview of the tools available in this area.
 
 ## Tool fiche
-Unless mentioned otherwise, the examples are created using the different tools, in combination with...
+Unless mentioned otherwise, the examples are created using the different tools in combination with...
 
 <table>
     <tr>
