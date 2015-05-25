@@ -1,6 +1,3 @@
-[[Home]]
-
-# Cucumber
 ## Intro
 Short description of Cucumber-JVM...
 
@@ -10,5 +7,5 @@ Short description of Cucumber-JVM...
 * [[Manual]]
 
 ## Examples
-* Integration test
-* Unit test
+* [[Integration test]]
+* [[Unit test]]
