@@ -8,3 +8,7 @@ Short description of Cucumber-JVM...
 * Home page: https://cucumber.io/
 * GitHub: https://github.com/cucumber/cucumber-jvm
 * [[Manual]]
+
+## Examples
+* Integration test
+* Unit test
