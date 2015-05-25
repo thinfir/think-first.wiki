@@ -2,7 +2,7 @@
 
 # Cucumber
 ## Intro
-Short description of cucumber...
+Short description of Cucumber-JVM...
 
 ## Links
 * Home page: https://cucumber.io/
