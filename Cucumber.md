@@ -7,5 +7,5 @@ Short description of Cucumber-JVM...
 * [[Manual]]
 
 ## Examples
-* [[Integration test]]
-* [[Unit test]]
+* [[Cucumber Integration test]]
+* [[Cucumber Unit test]]
