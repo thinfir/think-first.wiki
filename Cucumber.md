@@ -8,6 +8,9 @@ Short description of Cucumber-JVM...
 * [[How to ...|Cucumber HowTo]]
 
 ## Examples
-* [[Acceptance test|Cucumber Acceptance test]]
-* [[Integration test|Cucumber Integration test]]
+
+## Examples
 * [[Unit test|Cucumber Unit test]]
+* [[Integration test Service|Cucumber Integration test]]
+* Integration test UI
+* Acceptance test?
