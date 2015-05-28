@@ -5,7 +5,7 @@ Short description of JNario...
 * [[How to ...|JNario HowTo]]
 
 ## Examples
-* [Unit test|JNario Unit test](http://thinkfirst.cyclone2.khleuven.be:38042/jnario-doc/org/khl/test/UnitTestsSuite.html)
+* [Unit test](http://thinkfirst.cyclone2.khleuven.be:38042/jnario-doc/org/khl/test/UnitTestsSuite.html)
 * [[Integration test Service|JNario Integration test]]
 * [Integration test UI](http://thinkfirst.cyclone2.khleuven.be:38042/selfassesstest/FeaturesSuite.html)
 * [Acceptance test](http://thinkfirst.cyclone2.khleuven.be:38042/jnario-doc/FeaturesSuite.html)
