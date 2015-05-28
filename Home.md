@@ -15,48 +15,69 @@ Why these tools ...
 <table>
     <tr>
         <th>Tool</th>
-        <th>Integration Test</th>
         <th>Unit test</th>
+        <th>Integration Test Service</th>
+        <th>Integration Test Ui</th>
     </tr>
     <tr>
         <td>[[Cucumber]]</td>
-        <td>[[...|Cucumber Integration Test]]</td>
         <td>[[...|Cucumber Unit Test]]</td>
+        <td>[[...|Cucumber Integration Test]]</td>
+        <td>[[...]]</td>
     </tr>
     <tr>
         <td>[[JNario]]</td>
-        <td>[[...|JNario Integration Test]]</td>
         <td>[[...|JNario Unit Test]]</td>
+        <td>[[...|JNario Integration Test]]</td>
+        <td>[[...]]</td>
     </tr>
     <tr>
         <td>[[JBehave]]</td>
-        <td>[[...|JBehave Integration Test]]</td>
         <td>[[...|JBehave Unit Test]]</td>
+        <td>[[...|JBehave Integration Test]]</td>
+        <td>[[...]]</td>
     </tr>
     <tr>
         <td>[[easyB]]</td>
-        <td>[[...|easyB Integration Test]]</td>
         <td>[[...|easyB Unit Test]]</td>
+        <td>[[...|easyB Integration Test]]</td>
+        <td>[[...]]</td>
     </tr>
     <tr>
         <td>[[Concordion]]</td>
-        <td>[[...|Concordion Integration Test]]</td>
         <td>[[...|Concordion Unit Test]]</td>
+        <td>[[...|Concordion Integration Test]]</td>
+        <td>[[...]]</td>
     </tr>
     <tr>
         <td>[[FitNesse]]</td>
-        <td>[[...|FitNesse Integration Test]]</td>
         <td>[[...|FitNesse Unit Test]]</td>
+        <td>[[...|FitNesse Integration Test]]</td>
+        <td>[[...]]</td>
     </tr>
     <tr>
         <td>[[Robot Framework]]</td>
-        <td>[[...|Robot Framework Integration Test]]</td>
         <td>[[...|Robot Framework Unit Test]]</td>
+        <td>[[...|Robot Framework Integration Test]]</td>
+        <td>[[...]]</td>
     </tr>
     <tr>
         <td>[[ScalaTest]]</td>
-        <td>[[...|ScalaTest Integration Test]]</td>
         <td>[[...|ScalaTest Unit Test]]</td>
+        <td>[[...|ScalaTest Integration Test]]</td>
+        <td>[[...]]</td>
+    </tr>
+    <tr>
+        <td>[[Specs2]]</td>
+        <td>[[...|Specs2 Unit Test]]</td>
+        <td>[[...|Specs2 Integration Test]]</td>
+        <td>[[...]]</td>
+    </tr>
+    <tr>
+        <td>[[easyB]]</td>
+        <td>[[...|easyB Unit Test]]</td>
+        <td>[[...|Specs2 Integration Test]]</td>
+        <td>[[...]]</td>
     </tr>
 </table>
 
