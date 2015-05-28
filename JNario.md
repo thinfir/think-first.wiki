@@ -1,8 +1,6 @@
 ## Intro
 Short description of JNario...
 
-## Links
-* Home page: http://jnario.org/
 * [[Manual|JNario Manual]]
 * [[How to ...|JNario HowTo]]
 
@@ -11,3 +9,6 @@ Short description of JNario...
 * [[Integration test Service|JNario Integration test]]
 * [Integration test UI](http://thinkfirst.cyclone2.khleuven.be:38042/selfassesstest/FeaturesSuite.html)
 * Acceptance test?
+
+## Links
+* Home page: http://jnario.org/
